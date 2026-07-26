@@ -1,9 +1,5 @@
 # This is Richard Lo
-- 🤔 Just came back from a 6 months exchange program in Japan
-- 😪 Just had a great time with love during CNY
-- 🥷 Strive to finish my MsC in Computer Science, NDHU
-
-![fujiyama](https://github.com/jeniebeez/jeniebeez/blob/main/img/fujimount2026.jpg)
+- 🥳 Finally got my Master degree in CS this July, Woo-Hoo !
 
 <!--
 **jeniebeez/jeniebeez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -17,3 +13,5 @@ Here are some ideas to get you started:
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - ⚡ Fun fact: ...
+
+<img src="https://github.com/jeniebeez/jeniebeez/blob/main/img/fujimount2026.jpg" width="50%">
