@@ -1,5 +1,5 @@
 # This is Richard Lo
-- 🥳 Finally got my Master degree in CS this July, Woo-Hoo !
+- Job Seeking 🤡
 
 <!--
 **jeniebeez/jeniebeez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
